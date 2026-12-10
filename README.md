@@ -1,7 +1,7 @@
 # Hi, I'm Sourav Kumar Khatai 👋
 ### Software Engineer | Java & Backend Specialist
 
-I am an  Software Engineer specializing in building scalable, high-throughput, and event-driven microservices using **Java, Spring Boot, Microservices, AWS, Apache Kafka and Docker**. I enjoy optimizing backend architectures, containerizing deployments, and solving data structure and algorithmic problems, solved 300+ problems on leetcode.
+I am an  Software Engineer specializing in building scalable, high-throughput, and event-driven microservices using **Java, Spring Boot, Microservices, AWS, Apache Kafka and Docker**. I enjoy optimizing backend architectures, containerizing deployments, CI/CD and solving data structure and algorithmic problems, solved 300+ problems on leetcode and expertise in Design Patterns.
 
 ---
 
