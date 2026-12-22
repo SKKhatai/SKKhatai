@@ -33,7 +33,7 @@ I am an  Software Engineer specializing in building scalable, high-throughput, a
 
 ---
 
-### 🚀 Key Projects
+### 🚀 Key Projects Structures
 
 * **[HypeStream - Event-Driven E-Commerce](https://github.com/SKKhatai/HypeStream-Microservices)**
   * A high-concurrency event-driven e-commerce platform built with Java 21, Spring Boot, and Apache Kafka.
