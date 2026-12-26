@@ -5,7 +5,7 @@ I am an  Software Engineer specializing in building scalable, high-throughput, a
 
 ---
 
-### 💻 Tech Stack & Tools
+### 💻 Tech Stack
 
 **Backend & Frameworks:**  
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
